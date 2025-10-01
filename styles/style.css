@@ -1,0 +1,232 @@
+* {
+    box-sizing: border-box;
+
+}
+/* Configração universal da página */
+body {
+    margin: 0;
+    font-family: sans-serif;
+
+}
+
+.header {
+    background-color: black;
+    border-bottom: 3px solid #32b9cd;
+}
+
+.header .container { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 120px;
+
+
+}
+/* Estilização do header dentro do container. Tem que chamar ambas às tags. */
+.titulo {
+    color: #32b9cd;
+}
+
+.navbar {
+    display: flex;
+    list-style: none;
+    width: 700px;
+    justify-content: space-between;
+    color: #e3b062;
+}
+
+.navbar a {
+    color: #e3b062;
+    outline: none;
+    text-decoration: none;
+}
+/* Quando chamar um elemento HTML, não necessita de . */
+
+.agora {
+    font-weight: bolder;
+}
+
+.banner {
+    height: 400px;
+    width: 100%;
+    background-image: url('../assets/imgs/bg-jelly-fish-para-home.png');
+    background-size: cover;
+}
+
+.banner .container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner .container p {
+    width: 170px;
+    color: white;
+    margin: 0;
+    font-size: 24px;
+}
+
+.banner .container span {
+    font-weight: bolder;
+    color: #32b9cd;
+}
+
+.social {
+    height: 400px;
+    width: 100%;
+    background-color: #dcdcdc;
+}
+
+.social .container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boxes {
+    width: 80%;
+    height: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.box {
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.box img {
+    width: 120px;
+    height: 120px;
+}
+
+.box h4 {
+    margin: 0;
+    margin-top: 10px;
+    color: #ed145b;
+}
+
+.footer {
+    width: 100;
+    height: 120px;
+    background-color: #32b9cd;
+}
+
+.footer .container {
+    display: flex;
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+
+.footer h4 {
+    margin-bottom: 0;
+}
+
+/* Término do Index.html. */
+
+.login {
+    height: 700px;
+    width: 100%;
+    background-image: url('../assets/imgs/bg-jelly-fish-para-home.png');
+    background-size: cover;
+}
+
+.login .container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.login .container .card{
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #C0C0C0;
+    
+}
+
+.card-login {
+    color: #ed145c94;
+    width: 530px;
+    height: 230px;
+    display: flex;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0;
+    
+}
+
+.card-login h2 {
+    margin: 0px;
+}
+
+.card-cadastro h2 {
+    margin: 0px;
+}
+
+.campo {
+margin-top: 5px;
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+font-weight: bold;
+    
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    gap: 7px;
+    align-items: center;
+}
+
+input {
+    width: 420px;
+    height: 35px;
+    border-radius: 7px;
+    border: 2px solid #32b9cd;
+    text-align: center;
+}
+
+.botao {
+    align-self: center;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    background-color: #ed145b;
+    border-radius: 5px;
+    border-width: 0px;
+    height: 30px;
+    width: 130px;
+    
+}
+
+/* Fim da tela Login */
+
+.card-cadastro {
+    width: 520px;
+    height: 420px;
+    border-radius: 7px;
+    color: #ed145c94
+}
+
